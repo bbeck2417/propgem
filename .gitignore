@@ -1,0 +1,16 @@
+# Environments
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.ruff_cache/
+venv/
+
+# Node
+propgem-frontend/node_modules/
+propgem-frontend/dist/
+propgem-frontend/.env*
+!propgem-frontend/.env.example

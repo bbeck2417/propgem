@@ -1,0 +1,9 @@
+{
+    "player_name": "Alex Abrines",
+    "stat_type": "pts",
+    "threshold": 25.0,
+    "games_played": 0,
+    "games_exceeded": 0,
+    "hit_rate": 0.0,
+    "games_data": []
+}
